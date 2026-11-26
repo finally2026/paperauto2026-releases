@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-26T10:19:43.557Z",
+  "channels": {
+    "stable": {
+      "latestVersion": "2.3.0",
+      "rolloutPercent": 100,
+      "forceUpdate": false,
+      "blockedVersions": [],
+      "releaseNotes": [
+        "PaperForge v2.3.0 常规修复与体验优化"
+      ]
+    },
+    "beta": {
+      "latestVersion": "2.3.1-beta.1",
+      "rolloutPercent": 100,
+      "forceUpdate": false,
+      "blockedVersions": [],
+      "feedUrl": "https://ghfast.top/https://github.com/finally2026/paperauto2026-releases/releases/download/v2.3.1-beta.1",
+      "releaseNotes": [
+        "新增远程自动增量更新与灰度策略控制",
+        "支持公开零源码发行仓与国内镜像加速",
+        "新增一键脱敏诊断日志导出"
+      ]
+    }
+  }
+}
